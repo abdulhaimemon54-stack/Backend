@@ -4,8 +4,7 @@ import { DB_NAME } from "../constant.js";
 const connectDB = async () => {
     try {
         const connectionInstance = await mongoose.connect(
-            `${process.env.MONGODB_URL}/${DB_NAME}`,
-            { serverSelectionTimeoutMS: 10000 }
+            `${process.env.MONGODB_URL}/${DB_NAME}`
         )
         console.log(`\n MONGODB Connected Successfully!! DB Host:${connectionInstance.connection.host}`);
     
